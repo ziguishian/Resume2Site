@@ -1,0 +1,37 @@
+# Local Codex / agent state
+.agents/
+
+# Local generated test sites and private resume-derived previews
+abbey-personal-site/
+abbey-react-site/
+hero-candidates/
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+build/
+**/dist/
+**/build/
+
+# Generated runtime assets from sample websites
+**/public/generated/
+**/generated/
+
+# Logs and local caches
+*.log
+*.tmp
+*.tsbuildinfo
+.vite/
+.cache/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db

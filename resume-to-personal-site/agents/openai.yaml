@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resume2Site"
+  short_description: "根据简历做独立设计、首屏评分与建站"
+  default_prompt: "Use $resume-to-personal-site to plan a premium personal website from my resume, ask a short Socratic brief or use the Modern Swedish Minimal Grid default, create a run-specific design brief, create four distinct personal-site Hero wireframe strategies, generate and score four image-model Hero webpage screenshot-style preview candidates, create generated assets for every image slot including the portrait, wait for my selected direction, then build it in React without placeholders."
