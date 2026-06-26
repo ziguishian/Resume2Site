@@ -38,6 +38,16 @@ Resume2Site 是一个用于 Codex 的个人网站生成 Skill。它不把简历�
 - 需要个人品牌页、作品集页、顾问主页或创始人主页的人
 - 想把一份普通简历变成可展示、可导出 PDF 的高级个人网站的人
 
+## 示例
+<img width="3840" height="2029" alt="image" src="https://github.com/user-attachments/assets/12600ca5-1c5d-4912-aeb1-dfd3f5c250da" />
+<img width="3840" height="2029" alt="image" src="https://github.com/user-attachments/assets/0d823510-d936-4fc1-8ab1-5eae00cd37fe" />
+<img width="3840" height="2029" alt="image" src="https://github.com/user-attachments/assets/6dcff87c-595f-4904-8da4-939e91a77508" />
+<img width="3840" height="2029" alt="image" src="https://github.com/user-attachments/assets/9c112c84-59e7-4c35-b46e-08287e0a6547" />
+
+
+
+
+
 ## 核心能力
 
 - 简历解析：提取身份、目标岗位、经历、项目、能力、证据和缺失信息。
