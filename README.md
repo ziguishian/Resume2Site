@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="resume-to-personal-site/assets/brand/lingju-huijing-logo.svg" width="180" alt="Resume2Site logo" />
-</p>
-
 <h1 align="center">Resume2Site</h1>
 
 <p align="center">
