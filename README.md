@@ -39,6 +39,8 @@ Resume2Site 是一个用于 Codex 的个人网站生成 Skill。它不把简历�
 - 想把一份普通简历变成可展示、可导出 PDF 的高级个人网站的人
 
 ## 示例
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/e55b34d5-e0c6-4325-a498-e8845631e9f6" />
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/89eabe25-7b06-4af5-9ce1-4644222001c4" />
 <img width="3840" height="2029" alt="image" src="https://github.com/user-attachments/assets/12600ca5-1c5d-4912-aeb1-dfd3f5c250da" />
 <img width="3840" height="2029" alt="image" src="https://github.com/user-attachments/assets/0d823510-d936-4fc1-8ab1-5eae00cd37fe" />
 <img width="3840" height="2029" alt="image" src="https://github.com/user-attachments/assets/6dcff87c-595f-4904-8da4-939e91a77508" />
