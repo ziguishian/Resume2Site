@@ -38,14 +38,6 @@ Resume2Site 是一个用于 Codex 的个人网站生成 Skill。它不把简历�
 - 需要个人品牌页、作品集页、顾问主页或创始人主页的人
 - 想把一份普通简历变成可展示、可导出 PDF 的高级个人网站的人
 
-## Star History
-
-<p align="center">
-  <a href="https://star-history.com/#ziguishian/Resume2Site&Date">
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ziguishian/Resume2Site&type=Date" />
-  </a>
-</p>
-
 ## 核心能力
 
 - 简历解析：提取身份、目标岗位、经历、项目、能力、证据和缺失信息。
@@ -183,6 +175,14 @@ Resume2Site/
 - 更严格的视觉评分 Rubric
 - 更自然的中文/英文网站文案规则
 - 更稳健的 React/Vite 生成模板
+
+## Star History
+
+<p align="center">
+  <a href="https://star-history.com/#ziguishian/Resume2Site&Date">
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ziguishian/Resume2Site&type=Date" />
+  </a>
+</p>
 
 ## License
 
